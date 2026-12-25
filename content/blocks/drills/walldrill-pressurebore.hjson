@@ -1,0 +1,42 @@
+type: beamDrill
+size: 2
+squareSprite: false
+health: 150
+armor: 0
+category: production
+requirements: [
+    iron/10
+    gold/5
+]
+buildTime: 14
+research: {
+    planet: ion
+    parent: drill-rotary
+}
+researchCost: [
+    iron/5
+    gold/5
+]
+alwaysUnlocked: false
+shownPlanets: [
+    ion
+    ]
+//special
+drillTime: 480
+tier: 1
+range: 5
+hasLiquids: true
+consumes: {
+  liquid: pressure/0.1
+  power: 0.2
+  liquids: {
+    liquids: [
+        water/0.04166666665
+        ]
+    optional: true
+    booster: true
+    }
+}
+liquidCapacity: 20
+ambientSound: loopMineBeam
+ambientSoundVolume: 0.75

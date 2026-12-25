@@ -1,0 +1,86 @@
+type: thermalGenerator
+size: 3
+squareSprite: false
+health: 500
+armor: 0
+category: production
+requirements: [
+    iron/25
+]
+buildTime: 60
+research: {
+    planet: ion
+    parent: korracore-origin
+}
+researchCost: [
+    iron/5
+]
+alwaysUnlocked: false
+shownPlanets: [
+    ion
+    ]
+//special
+attribute: pressure
+baseEfficiency: 0
+minEfficiency: 7.6499
+displayEfficiencyScale: 0.1111111111111111
+displayEfficiency: true
+powerProduction: 0.0111111111111
+hasLiquids: true
+liquidCapacity: 80
+outputLiquid: pressure/0.0555555555555
+craftTime: 120
+hasItems: false
+drawer: {
+  type: drawMulti
+  drawers: [
+    {
+      type: drawDefault
+    }
+    {
+      type: drawLiquidTile
+      drawLiquid: pressure
+      padLeft: 1
+      padTop: 1
+      padBottom: 1
+      padRight: 1
+    }
+    {
+      type: drawRegion
+      suffix: -rotator
+      spinSprite: true
+      rotateSpeed: 2.5
+      x: 0
+      y: 6.5
+    }
+    {
+      type: drawRegion
+      suffix: -rotator
+      spinSprite: true
+      rotateSpeed: 2.5
+      x: 6.5
+      y: 0
+    }
+    {
+      type: drawRegion
+      suffix: -rotator
+      spinSprite: true
+      rotateSpeed: 2.5
+      x: 0
+      y: -6.5
+    }
+    {
+      type: drawRegion
+      suffix: -rotator
+      spinSprite: true
+      rotateSpeed: 2.5
+      x: -6.5
+      y: 0
+    }
+    {
+      type: drawRegion
+      suffix: -top
+    }
+  ]
+}
+fullOverride: pot-ventdrill-pressurechamber-full

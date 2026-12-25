@@ -1,0 +1,7 @@
+planet: ion
+sector: 11
+captureWave: 0
+difficulty: 1
+research: ion
+alwaysUnlocked: true
+outline: false

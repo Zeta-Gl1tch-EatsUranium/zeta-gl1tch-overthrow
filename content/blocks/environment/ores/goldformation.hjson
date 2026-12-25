@@ -1,0 +1,7 @@
+type: tallBlock
+name: Gold Formation
+variants: 2
+shadowOffset: -1.5
+clipSize: 54
+// Special
+itemDrop: gold

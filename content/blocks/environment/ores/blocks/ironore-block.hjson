@@ -1,0 +1,11 @@
+type: prop
+name: Iron Cluster
+variants: 2
+breakSound: rockBreak
+// Special
+size: 1
+instantDeconstruct: false
+requirements: [
+	iron/50
+]
+buildVisibility: sandboxOnly

@@ -1,0 +1,25 @@
+type: powerNode
+size: 1
+squareSprite: false
+health: 100
+armor: 0
+category: power
+requirements: [
+    iron/6
+    gold/10
+]
+buildTime: 15
+research: {
+    planet: ion
+    parent: pylon
+}
+researchCostMultiplier: 0
+alwaysUnlocked: false
+shownPlanets: [
+    ion
+    ]
+//special
+maxNodes: 10
+laserRange: 5
+laserColor1: fff6bd
+laserColor2: 793828

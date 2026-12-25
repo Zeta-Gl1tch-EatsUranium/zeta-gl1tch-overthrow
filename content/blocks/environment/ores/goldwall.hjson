@@ -1,0 +1,5 @@
+type: staticWall
+name: Gold Wall
+variants: 3
+// Special
+itemDrop: gold

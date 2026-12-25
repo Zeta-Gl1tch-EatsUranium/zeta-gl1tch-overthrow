@@ -1,0 +1,87 @@
+type: flying
+flying: true
+outlines: false
+speed: 5
+accel: 0.1
+drag: 0.05
+health: 160
+armor: 5
+hitSize: 10
+itemCapacity: 20
+isEnemy: false
+weapons: [
+  {
+  widthSinMag: 0.1
+    x: 0
+    y: 0
+    laserColor: e7bf92
+    mirror: false
+    type: repairBeamWeapon
+    rotate: true
+    targetBuildings: true
+    targetUnits: false
+    autoTarget: true
+    controllable: false
+    reload: 20
+    shootY: 0
+    shootCone: 15
+    beamWidth: 0.5
+    repairSpeed: 0.75
+    fractionRepairSpeed: 0.05
+    bullet: {
+      type: BulletType
+      minRange: 8
+      maxRange: 80
+    }
+  }
+]
+faceTarget: true
+range: 80
+research: {
+  planet: ion
+  parent: korracore-origin
+}
+alwaysUnlocked: true
+shownPlanets: [
+  ion
+]
+// Special - Flying
+lowAltitude: true
+engineOffset: 0
+engines: [
+   {
+    x: 0
+    y: 5.5
+    radius: 2.5
+    rotation: 90
+   }
+   {
+    x: 0
+    y: -5.5
+    radius: 2.5
+    rotation: -90
+   }
+   {
+    x: 5.5
+    y: 0
+    radius: 2.5
+    rotation: 0
+   }
+   {
+    x: -5.5
+    y: 0
+    radius: 2.5
+    rotation: 180
+   }
+]
+// Special - Core
+targetable: false
+mineFloor: true
+mineWalls: true
+mineSpeed: 6.5
+mineTier: 1
+mineRange: 80
+itemCapacity: 20
+buildSpeed: 1
+buildBeamOffset: 5
+controller: builderAI

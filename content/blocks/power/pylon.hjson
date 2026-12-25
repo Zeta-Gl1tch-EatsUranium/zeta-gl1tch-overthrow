@@ -1,0 +1,28 @@
+type: powerNode
+size: 1
+squareSprite: false
+health: 100
+armor: 0
+category: power
+requirements: [
+    iron/8
+    gold/8
+]
+buildTime: 7.5
+research: {
+    planet: ion
+    parent: korracore-origin
+}
+researchCost: [
+    iron/5
+    gold/5
+]
+alwaysUnlocked: false
+shownPlanets: [
+    ion
+    ]
+//special
+maxNodes: 3
+laserRange: 10
+laserColor1: fff6bd
+laserColor2: 793828

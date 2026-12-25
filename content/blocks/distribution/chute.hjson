@@ -1,0 +1,25 @@
+type: duct
+size: 1
+squareSprite: true
+health: 50
+armor: 0
+category: distribution
+requirements: [
+    iron/1
+]
+buildTime: 0.6
+research: {
+    planet: ion
+    parent: korracore-origin
+}
+researchCostMultiplier: 0
+alwaysUnlocked: false
+shownPlanets: [
+    ion
+    ]
+// Special
+speed: 12
+bridgeReplacement: chute-bridge
+junctionReplacement: chute-junction
+fullOverride: pot-chute-bottom-0
+solid: false

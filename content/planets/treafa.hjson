@@ -1,0 +1,99 @@
+// Meshes
+mesh: [
+  {
+    // Rock
+    type: NoiseMesh
+    divisions: 3
+    seed: 555
+    radius: 0.250
+    color1: 7d8389
+    color2: 6c737a
+    octaves: 2
+    persistence: 0.4
+    mag: 1.25
+  }
+  {
+    // Ice
+    type: NoiseMesh
+    divisions: 3
+    seed: 193
+    radius: 0.250
+    color1: 73aac140
+    color2: 679cb340
+    octaves: 2
+    persistence: 0.4
+    mag: 1.00
+  }
+]
+cloudMesh: [
+ {
+   type: HexSkyMesh
+   speed: 1.000
+   radius: 0.15
+   divisions: 5
+   seed: 999
+   color: 6f93a199
+   octaves: 5
+   persistence: 0.70
+   thresh: 0.45
+  }
+  {
+   type: HexSkyMesh
+   speed: 1.500
+   radius: 0.2
+   divisions: 5
+   seed: 999
+   color: 7ca1b065
+   octaves: 2
+   persistence: 0.55
+   thresh: 0.25
+  }
+]
+generator: {
+  octaves: 2
+  persistence: 0.52
+  scale: 22
+  mag: 0.721
+  thresh: 1.152
+  min: 100
+  max: 100
+  radMin: 220
+  radMax: 600
+  iceChance: 0.51
+  carbonChance: 0.32
+  berylChance: 0
+  ferricChance: 0.26
+}
+// Visuals
+parent: ion
+solarSystem: pyla
+tidalLock: true
+sectorSeed: 937
+drawOrbit: true
+orbitRadius: 5.6
+orbitSpacing: 1
+radius: 0.270
+minZoom: 6
+maxZoom: 4
+hasAtmosphere: true
+atmosphereRadIn: 0
+atmosphereRadOut: 0.10
+atmosphereColor: 7ca1b0
+updateLighting: true
+bloom: false
+
+visible: true
+iconColor: 7ca1b0
+// Gamering
+alwaysUnlocked: false
+accessible: false
+sectorSize: 1
+startSector: 7
+clearSectorOnLose: true
+allowLaunchSchematics: false
+allowLaunchToNumbered: false
+allowLaunchLoadout: false
+allowSectorInvasion: false
+allowWaves: true
+defaultCore: core-shard
+prebuildBase: false

@@ -1,0 +1,23 @@
+type:
+size:
+squareSprite: false
+health:
+armor:
+category:
+requirements: [
+    copper/1
+]
+buildTime:
+research: {
+    planet: ion
+    parent:
+    objectives: [
+  ]
+}
+researchCost: [
+    copper/1
+]
+alwaysUnlocked: false
+shownPlanets: [
+    ion
+    ]

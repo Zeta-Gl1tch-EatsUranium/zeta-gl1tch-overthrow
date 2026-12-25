@@ -1,0 +1,109 @@
+// Meshes
+mesh: [
+   {
+    //red rock
+    type: NoiseMesh
+    divisions: 3
+    seed: 301
+    radius: 0.725
+    color1: 825d5d
+    color2: 6a4a47
+    octaves: 2
+    persistence: 0.3
+    mag: 1.40
+  }
+  {
+    //lava
+    type: NoiseMesh
+    divisions: 3
+    seed: 219
+    radius: 0.750
+    color1: cb6d4b40
+    color2: b3623740
+    octaves: 2
+    persistence: 0.4
+    mag: 1.00
+  }
+]
+cloudMesh: [
+ {
+   type: HexSkyMesh
+   speed: 2.000
+   radius: 0.15
+   divisions: 5
+   seed: 190
+   color: 84590fdd
+   octaves: 5
+   persistence: 0.80
+   thresh: 0.45
+  }
+  {
+   type: HexSkyMesh
+   speed: 3.250
+   radius: 0.2
+   divisions: 5
+   seed: 190
+   color: 2f271bbb
+   octaves: 2
+   persistence: 0.50
+   thresh: 0.35
+   }
+  {
+   type: HexSkyMesh
+   speed: 4.500
+   radius: 0.25
+   divisions: 5
+   seed: 190
+   color: 5a260499
+   octaves: 3
+   persistence: 0.45
+   thresh: 0.30
+   }
+]
+generator: {
+  octaves: 2
+  persistence: 0.52
+  scale: 22
+  mag: 0.721
+  thresh: 1.152
+  min: 100
+  max: 100
+  radMin: 220
+  radMax: 600
+  iceChance: 0.51
+  carbonChance: 0.32
+  berylChance: 0
+  ferricChance: 0.26
+}
+// Visuals
+parent: pyla
+solarSystem: pyla
+tidalLock: true
+sectorSeed: 937
+drawOrbit: true
+orbitRadius: 10
+orbitSpacing: 1
+radius: 0.800
+minZoom: 1
+hasAtmosphere: true
+atmosphereRadIn: 0
+atmosphereRadOut: 0.35
+atmosphereColor: 5a2604
+updateLighting: true
+bloom: false
+
+visible: true
+iconColor: 5a2604
+// Gamering
+alwaysUnlocked: true
+accessible: true
+sectorSize: 1
+startSector: 7
+clearSectorOnLose: true
+allowLaunchSchematics: false
+allowLaunchToNumbered: false
+allowLaunchLoadout: false
+allowSectorInvasion: false
+allowWaves: true
+defaultCore: core-bastion
+prebuildBase: false

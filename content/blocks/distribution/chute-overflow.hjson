@@ -1,0 +1,27 @@
+type: overflowDuct
+size: 1
+squareSprite: true
+health: 65
+armor: 0
+category: distribution
+requirements: [
+    iron/3
+    gold/1
+]
+buildTime: 0.6
+research: {
+    planet: ion
+    parent: chute-router
+}
+researchCost: [
+    iron/5
+    gold/5
+]
+alwaysUnlocked: false
+shownPlanets: [
+    ion
+    ]
+// Special
+speed: 12
+solid: false
+invert: false

@@ -1,0 +1,182 @@
+name: pot
+displayName: "[[]#89939c]Project:[[]] [[]#c7a4f5]Overthrow[[]]"
+subtitle: "Nothing built lasts forever."
+author:
+'''
+CODERS & DESIGNERS:
+[[]#3eb489]Zeta-Gl1tch,[[]] [[]#b15f39]Sh1penfire.[[]]
+  PLAYTESTERS:
+[[]#444444]Noobtech[[]] [[]#bbbbbb]Corporation,[[]] [[]#00ffff]Andrei.[[]]
+    OTHER THANKS:
+[[]#f15454]ProtoN[[]] - Un-dumbing [[]#3eb489]Zeta-Gl1tch.[[]]
+'''
+description:
+'''
+Nothing built lasts forever.
+But chaos and emptiness doesn't last forever either.
+    Restore peace to [[]#5c6f68]Ion.[[]]
+    Restore the [[]#886fd6]Apex Korra.[[]]
+        Fend off the [[]#eab678]Sartrov.[[]]
+        Fend off the [[]#5d69c4]Overgrowth.[[]]
+        Fend off the [[]#f15454]Tyra.[[]]
+
+A simple mod that adds a new campaign by getting the most out of HJSON.
+We aim to have SOLELY unique content, and any overlaping names will have their own unique properties.
+The basic idea is that there are 4 teams, which each have their set of unique content, and you only play as ONE of them!
+
+Inspired by:
+Aquarion
+  Asthosus
+    [orange[]]Echo[[]] [#5aaabd[]]Fleet[[]]
+      [[]#ea9ad6]Meld[[]]
+
+COMPLETED CONTENT:
+1 Campaign Sector, 0 Optional Sectors
+2 Items, 2 Fluids
+3 Korra Cores, 0 Sartrov Cores, 0 Overgrowth Cores, 0 Tyra Cores
+Level 1 Distribution, Level 1 Fluid Distribution, Level 1 Power Distribution
+1 Ground Drill, 1 Wall Drill, 1 Vent Drill
+0 Factories
+1 Power Producer
+0 Walls, 1 Repair Field
+1 Turret
+0 Units, 1 Core Unit
+3 Biomes, 2 Ores
+3 Research Logs
+'''
+version: "Alpha 0.0.1"
+minGameVersion: 160
+hidden: false
+contentOrder: [
+  // Planets
+pyla
+ion
+  treafa
+therma
+  // Items
+iron
+gold
+  // Fluids
+liquidzelyne
+pressure
+  // Blocks
+    // Cores & Storage
+      // Korra
+korracore-origin
+korracore-matrix
+korracore-nexus
+      // Sartrov
+      // Overgrowth
+      // Tyra
+    // Distribution - Item
+chute
+chute-junction
+chute-router
+chute-bridge
+chute-overflow
+chute-overflowinvert
+      // Korra
+      // Sartrov
+      // Overgrowth
+      // Tyra
+    // Distribution - Liquid
+siphon
+pipe
+pipejunction
+piperouter
+pipebridge
+      // Korra
+      // Sartrov
+      // Overgrowth
+      // Tyra
+    // Extraction
+      // Korra
+drill-rotary
+walldrill-pressurebore
+ventdrill-pressurechamber
+      // Sartrov
+      // Overgrowth
+      // Tyra
+    // Production
+      // Korra
+      // Sartrov
+      // Overgrowth
+      // Tyra
+    // Power
+pylon
+connectionbasin
+biothermalgen
+      // Korra
+      // Sartrov
+      // Overgrowth
+      // Tyra
+    // Defense
+      // Walls, Menders, Shields
+        // Korra
+repairfield
+        // Sartrov
+        // Overgrowth
+        // Tyra
+      // Turrets
+        // Korra
+rotor
+        // Sartrov
+        // Overgrowth
+        // Tyra
+    // Unit Production & Healing
+      // Korra
+      // Sartrov
+      // Overgrowth
+      // Tyra
+  // Units
+    // Core
+      // Korra
+korracoreunit-echo
+      // Sartrov
+      // Overgrowth
+      // Tyra
+    // Offensive
+      // Korra
+      // Sartrov
+      // Overgrowth
+      // Tyra
+    // Specialized
+      // Korra
+      // Sartrov
+      // Overgrowth
+      // Tyra
+  // Environment
+    // Granite
+granitefloor
+graniteboulder
+granitewall
+granitevent
+granitecorefloor
+squaregranite
+    // Zelyne
+zelynefloor
+zelyneboulder
+zelynewall
+liquidzelynefloor
+zelynebush
+zelynecoral
+    // Transition Zones
+      // Weak Granite
+weakgranitefloor
+weakgraniteboulder
+weakgranitewall
+    // Ores
+ironore
+ironore-block
+goldwall
+goldformation
+goldore-block
+  // Status
+  // Research Logs
+    // Environment
+barrens
+zelyneplains
+transitionzones
+  // Sectors
+01-basin
+]

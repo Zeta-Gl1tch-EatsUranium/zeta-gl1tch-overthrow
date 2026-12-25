@@ -1,0 +1,91 @@
+type: regenProjector
+size: 2
+squareSprite: false
+health: 1200
+armor: 5
+category: defense
+requirements: [
+    iron/100
+    gold/80
+    silicon/30
+    phase-fabric/10
+]
+buildTime: 90
+research: {
+    planet: ion
+    parent: korracore-origin
+    objectives: [
+    {
+        type: onSector
+        preset: planetaryTerminal
+    }
+  ]
+}
+researchCost: [
+    iron/2250
+    gold/1750
+    silicon/1000
+    phase-fabric/400
+]
+alwaysUnlocked: false
+shownPlanets: [
+    ion
+    ]
+// Special
+range: 16
+consumes: {
+  power: 5
+  items: {
+    items: [
+      phase-fabric/1
+    ]
+    optional: true
+    booster: true
+  }
+}
+optionalUseTime: 120
+optionalMultiplier: 2
+baseColor: 8decab
+effect: {
+  type: ParticleEffect
+  colorFrom: 8decab
+  colorTo: 6fc694
+  particles: 3
+  line: true
+  length: 3
+  baseLength: 2
+  strokeFrom: 0.6
+  strokeTo: 1.6
+  lifetime: 90
+  cone: 360
+  interp: pow2
+  sizeInterp: pow2Out
+}
+healPercent: 0.05
+drawer: {
+  type: drawMulti
+  drawers: [
+    {
+      type: drawDefault
+    }
+    {
+      type: drawPulseShape
+      square: true
+      color: 8decab
+    }
+    {
+      type: drawGlowRegion
+      suffix: -healbig
+      spinSprite: true
+      rotateSpeed: 5
+      color: 8decab
+    }
+    {
+      type: drawGlowRegion
+      suffix: -healsmall
+      spinSprite: true
+      rotateSpeed: -5
+      color: 8decab
+    }
+  ]
+}

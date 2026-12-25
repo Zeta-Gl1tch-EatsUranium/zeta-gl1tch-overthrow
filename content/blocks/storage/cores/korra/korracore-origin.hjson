@@ -1,0 +1,26 @@
+type: coreBlock
+size: 3
+squareSprite: false
+health: 2000
+armor: 10
+category: effect
+requirements: [
+    iron/750
+    gold/500
+]
+buildTime: 1200
+alwaysUnlocked: true
+shownPlanets: [
+    ion
+    ]
+// Special
+thrusterLength: 6
+unitType: korracoreunit-echo
+isFirstTier: true
+itemCapacity: 2000
+unitCapModifier: 14
+research: {
+    planet: ion
+    root: true
+    name: Ion - Korra
+}

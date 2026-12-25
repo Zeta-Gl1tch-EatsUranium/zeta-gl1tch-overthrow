@@ -1,0 +1,11 @@
+type: prop
+name: Gold Cluster
+variants: 2
+breakSound: rockBreak
+// Special
+size: 1
+instantDeconstruct: false
+requirements: [
+	gold/50
+]
+buildVisibility: sandboxOnly

@@ -1,0 +1,7 @@
+outline: false
+show: true
+research: {
+    planet: ion
+    parent: ion
+}
+databaseCategory: environment-database

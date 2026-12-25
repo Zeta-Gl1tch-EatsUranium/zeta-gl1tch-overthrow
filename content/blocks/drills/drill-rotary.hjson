@@ -1,0 +1,39 @@
+type: drill
+size: 3
+squareSprite: false
+health: 120
+armor: 0
+category: production
+requirements: [
+    iron/15
+    gold/5
+]
+buildTime: 45
+research: {
+    planet: ion
+    parent: korracore-origin
+}
+researchCost: [
+    iron/5
+    gold/5
+]
+alwaysUnlocked: false
+shownPlanets: [
+    ion
+    ]
+// Special
+drillTime: 540
+consumes: {
+  power: 0.2
+  liquids: {
+    liquids: [
+        water/0.04166666665
+        ]
+    optional: true
+    booster: true
+    }
+}
+itemCapacity: 10
+liquidCapacity: 10
+tier: 2
+hasLiquids: true

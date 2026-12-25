@@ -1,0 +1,15 @@
+type: liquid
+gas: false
+heatCapacity: 0.5
+flammability: 0.35
+explosiveness: 0
+viscosity: 0.85
+temperature: 0.6
+color: 387658
+research: {
+    planet: ion
+    parent: ion
+}
+shownPlanets: [
+    ion
+]

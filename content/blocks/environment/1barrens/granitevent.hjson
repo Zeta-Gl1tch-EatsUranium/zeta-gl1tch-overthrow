@@ -1,0 +1,41 @@
+type: steamVent
+name: Granite Steam Vent
+blendGroup: granitefloor
+parent: granitefloor
+effect:{
+   type: MultiEffect
+   effects: [
+      {
+         type: ParticleEffect
+         particles: 2
+         lifetime: 195
+         sizeInterp: slope
+         length: 50
+         baseLength: 10
+         sizeFrom: 0
+         sizeTo: 5
+         colorFrom: c0e4ed80
+         colorTo: c0e4ed00
+         layer: 61.8
+         cone: 35
+         baseRotation: 30
+      }
+      {
+         type: ParticleEffect
+         particles: 4
+         lifetime: 180
+         sizeInterp: slope
+         length: 15
+         baseLength: 6
+         sizeFrom: 0
+         sizeTo: 4
+         colorFrom: c0e4ed80
+         colorTo: c0e4ed00
+         layer: 61.8
+         baseRotation: 30
+      }
+   ]
+}
+attributes: {
+   pressure: 1
+}

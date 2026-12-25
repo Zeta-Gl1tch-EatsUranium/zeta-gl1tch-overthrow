@@ -1,0 +1,28 @@
+type: liquidBridge
+size: 1
+squareSprite: true
+health: 75
+armor: 0
+category: liquid
+requirements: [
+    iron/8
+]
+buildTime: 6
+research: {
+    planet: ion
+    parent: piperouter
+}
+researchCost: [
+    iron/5
+]
+alwaysUnlocked: false
+shownPlanets: [
+    ion
+    ]
+// Special
+liquidCapacity: 24
+range: 4
+solid: true
+// Bridge Dumbassery
+hasPower: false
+conductivePower: false

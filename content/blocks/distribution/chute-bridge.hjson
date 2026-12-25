@@ -1,0 +1,28 @@
+type: ductBridge
+size: 1
+squareSprite: true
+health: 80
+armor: 0
+category: distribution
+requirements: [
+    iron/5
+]
+buildTime: 0.6
+research: {
+    planet: ion
+    parent: chute-junction
+}
+researchCost: [
+    iron/5
+]
+alwaysUnlocked: false
+shownPlanets: [
+    ion
+    ]
+// Special
+speed: 12
+range: 4
+solid: true
+// Bridge Dumbassery
+hasPower: false
+conductivePower: false

@@ -1,0 +1,15 @@
+type: liquid
+gas: true
+heatCapacity: 0.35
+flammability: 0
+explosiveness: 0.5
+viscosity: 0
+temperature: 0.5
+color: a6b2c2
+research: {
+    planet: ion
+    parent: liquidzelyne
+}
+shownPlanets: [
+    ion
+]

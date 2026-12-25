@@ -1,0 +1,128 @@
+// Meshes
+mesh: [
+  {
+    // Granite
+    type: NoiseMesh
+    divisions: 3
+    seed: 219
+    radius: 0.950
+    color1: 6f6875
+    color2: 5d5663
+    octaves: 2
+    persistence: 0.4
+    mag: 1.25
+  }
+  {
+    // Shale
+    type: NoiseMesh
+    divisions: 3
+    seed: 301
+    radius: 0.925
+    color1: 6a8280
+    color2: 566d6c
+    octaves: 2
+    persistence: 0.3
+    mag: 1.40
+  }
+  {
+    // Water Or Ice Depending On Location
+    type: NoiseMesh
+    divisions: 3
+    seed: 191
+    radius: 0.942
+    color1: 5e7ba740
+    color2: 4f6b9540
+    octaves: 2
+    persistence: 0.4
+    mag: 1.00
+  }
+]
+cloudMesh: [
+ {
+   type: HexSkyMesh
+   speed: 1.000
+   radius: 0.15
+   divisions: 5
+   seed: 345
+   color: 557463bb
+   octaves: 5
+   persistence: 0.70
+   thresh: 0.45
+  }
+  {
+   type: HexSkyMesh
+   speed: 2.000
+   radius: 0.2
+   divisions: 5
+   seed: 345
+   color: 617f6e92
+   octaves: 3
+   persistence: 0.55
+   thresh: 0.35
+   }
+  {
+   type: HexSkyMesh
+   speed: 3.000
+   radius: 0.25
+   divisions: 5
+   seed: 345
+   color: 6f897967
+   octaves: 2
+   persistence: 0.40
+   thresh: 0.25
+   }
+]
+generator: {
+  octaves: 2
+  persistence: 0.52
+  scale: 22
+  mag: 0.721
+  thresh: 1.152
+  min: 100
+  max: 100
+  radMin: 220
+  radMax: 600
+  iceChance: 0.51
+  carbonChance: 0.32
+  berylChance: 0
+  ferricChance: 0.26
+}
+// Visuals
+parent: pyla
+solarSystem: pyla
+tidalLock: false
+sectorSeed: 937
+drawOrbit: true
+orbitRadius: 40
+orbitSpacing: 1
+radius: 1.025
+minZoom: 1
+hasAtmosphere: true
+atmosphereRadIn: 0
+atmosphereRadOut: 0.35
+atmosphereColor: 5c6f68
+updateLighting: true
+bloom: false
+
+visible: true
+iconColor: 5c6f68
+// Gamering
+alwaysUnlocked: true
+accessible: true
+sectorSize: 2
+startSector: 11
+clearSectorOnLose: true
+allowLaunchSchematics: true
+allowLaunchToNumbered: true
+allowLaunchLoadout: false
+allowSectorInvasion: false
+allowWaves: true
+defaultCore: korracore-origin
+prebuildBase: false
+// Research
+research: {
+	planet: ion
+	root: true
+	requiresUnlock: false
+	name: Ion
+}

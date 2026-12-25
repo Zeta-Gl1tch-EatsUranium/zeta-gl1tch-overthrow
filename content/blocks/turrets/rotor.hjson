@@ -1,0 +1,96 @@
+type: itemTurret
+size: 2
+squareSprite: false
+health: 200
+armor: 0
+category: turret
+requirements: [
+    iron/30
+]
+buildTime: 30
+research: {
+    planet: ion
+    parent: korracore-origin
+    objectives: [
+    {
+        type: onSector
+        preset: planetaryTerminal
+    }
+  ]
+}
+researchCost: [
+    iron/10
+]
+alwaysUnlocked: false
+shownPlanets: [
+    ion
+    ]
+// Special
+outlineRadius: 0
+outlineColor: 00000000
+drawer: {
+  type: drawTurret
+  basePrefix: basicbase-
+  parts: [
+      {
+        type: regionPart
+        suffix: -lbarrel
+        mirror: false
+        under: true
+        progress: recoil
+        moveY: -0.75
+        recoilIndex: 0
+      }    
+      {
+        type: regionPart
+        suffix: -rbarrel
+        mirror: false
+        under: true
+        progress: recoil
+        moveY: -0.75
+        recoilIndex: 2
+      }  
+      {
+        type: regionPart
+        suffix: -mbarrel
+        mirror: false
+        under: true
+        progress: recoil
+        moveY: -0.75
+        recoilIndex: 1
+      }  
+   ]
+}
+range: 180
+recoil: 1
+recoilTime: 30
+recoils: 3
+reload: 30
+shoot: {
+  type: shootAlternate
+  spread: 2
+  barrels: 3
+  shots: 3
+  shotDelay: 10
+}
+ammoTypes: {
+    iron: {
+    despawnHit: true
+    hitSound: explosion
+    type: BasicBulletType
+    width: 6
+    height: 10
+    speed: 2.5
+    lifetime: 70
+    damage: 10
+    pierce: true
+    pierceCap: 2
+    frontColor: ccd2d4
+    backColor: 8e979c
+    trailChance: -1
+    trailWidth: 1.2
+    trailLength: 6
+    trailColor: 8e979c
+    ammoMultiplier: 2
+    }
+}

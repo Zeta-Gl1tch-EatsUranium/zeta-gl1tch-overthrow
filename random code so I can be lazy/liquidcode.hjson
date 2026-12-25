@@ -1,0 +1,15 @@
+type: liquid
+gas:
+heatCapacity:
+flammability:
+explosiveness:
+viscosity:
+temperature:
+color:
+research: {
+    planet: ion
+    parent:
+}
+shownPlanets: [
+    ion
+]

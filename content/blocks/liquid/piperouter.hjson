@@ -1,0 +1,25 @@
+type: liquidRouter
+size: 1
+squareSprite: true
+health: 60
+armor: 0
+category: liquid
+requirements: [
+    iron/5
+]
+buildTime: 0.6
+research: {
+    planet: ion
+    parent: pipejunction
+}
+researchCost: [
+    iron/5
+]
+alwaysUnlocked: false
+shownPlanets: [
+    ion
+    ]
+// Special
+liquidCapacity: 24
+solid: false
+fullOverride: pot-piperouter-bottom

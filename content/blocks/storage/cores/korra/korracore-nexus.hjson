@@ -1,0 +1,41 @@
+type: coreBlock
+size: 5
+squareSprite: false
+health: 12500
+armor: 25
+category: effect
+requirements: [
+    iron/3000
+    gold/2500
+    silicon/2000
+    titanium/1750
+    tungsten/750
+]
+buildTime: 2400
+research: {
+    planet: ion
+    parent: korracore-matrix
+    objectives: [
+        {
+            type: OnSector
+            preset: planetaryTerminal
+        }
+    ]
+}
+researchCost: [
+    iron/15000
+    gold/13500
+    silicon/1000
+    titanium/8500
+    tungsten/4000
+]
+alwaysUnlocked: false
+shownPlanets: [
+    ion
+    ]
+// Special
+thrusterLength: 10
+unitType: emanate
+isFirstTier: false
+itemCapacity: 10000
+unitCapModifier: 26

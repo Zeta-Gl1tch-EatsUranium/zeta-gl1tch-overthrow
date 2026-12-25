@@ -1,0 +1,24 @@
+type: pump
+size: 2
+squareSprite: false
+health: 120
+armor: 0
+category: liquid
+requirements: [
+    iron/15
+]
+buildTime: 30
+research: {
+    planet: ion
+    parent: korracore-origin
+}
+researchCost: [
+    iron/5
+]
+alwaysUnlocked: false
+shownPlanets: [
+    ion
+    ]
+// Special
+pumpAmount: 0.075
+liquidCapacity: 48

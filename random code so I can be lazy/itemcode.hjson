@@ -1,0 +1,14 @@
+type: item
+hardness:
+flammability:
+explosiveness:
+radioactivity:
+charge:
+color:
+research: {
+    planet: ion
+    parent:
+}
+shownPlanets: [
+    ion
+    ]

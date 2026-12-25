@@ -1,0 +1,25 @@
+type: conduit
+size: 1
+squareSprite: true
+health: 45
+armor: 0
+category: liquid
+requirements: [
+    iron/2
+]
+buildTime: 0.6
+research: {
+    planet: ion
+    parent: siphon
+}
+researchCostMultiplier: 0
+alwaysUnlocked: false
+shownPlanets: [
+    ion
+    ]
+// Special
+liquidCapacity: 12
+junctionReplacement: pipejunction
+bridgeReplacement: pipebridge
+solid: false
+fullOverride: pot-pipe-bottom-0

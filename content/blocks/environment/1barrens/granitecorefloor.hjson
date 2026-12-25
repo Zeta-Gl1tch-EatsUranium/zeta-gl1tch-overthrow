@@ -1,0 +1,5 @@
+type: floor
+name: Flattened Granite Floor
+variants: 3
+// Special
+allowCorePlacement: true
